@@ -48,3 +48,30 @@ You want your games to last longer than three points ? From the **general menu**
 From the **general menu**, choose **1 - play**.
 
 The game will begin, and will prompt you if you need to play (bot are not prompted). You can then choose the column where you want to play.
+
+## Tournament mode
+
+You have more than 2 players ? You want to make a competition between bots ? Here is the best place.
+From the **general menu**, go in **3 - Tournament mode**.
+
+The important parts are already explained inside the game, but this section will give you little tips and tricks that might not be obvious at first glance.
+
+### Choosing the length of the game
+
+The game will ask you how many points you'd like, between 1 and 9 (any incorrect input will be notified for correction).
+
+### Setting up the players
+
+1. Choose the name of this player (that will be used for turns, point counts, etc).
+2. Choose the symbol of this player (most of the characters are supported). **Tip** - using a lot of "noisy" characters looking too alike to each other can be confusing during the game, as it's harder to read the board. To solve this, you can choose to hit 'enter' without typing any symbol: if you do this, your symbol will either be 'X' or 'O', wether you're the player 1 or 2.
+3. Choose your type. Type the number of your choice. The answer "0" will always be "Human player", the others are the bots you have installed.
+
+The game will then ask you if you want more players. To add an other one, type his/her/its name. When you have finished, hit 'enter' without typing anything to begin the tournament.
+
+**Note.** If you have more than 12 players, they won't be displayed at the side of the board during the game. This is just a displaying issue, they are actually in-game and will play normally when their turn comes.
+
+### Tournament mode further explications
+
+Each game is chosen at random between 2 players in the remaining ones. At the end of each game, all the players who won no points are removed from the remaining players, until only one player is left.
+
+Winning a game equals to 1 tournament point, a draw gives 0.5 points to each opponents.
